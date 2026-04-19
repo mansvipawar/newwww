@@ -1,0 +1,83 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body { line-height: 1.6; background: #f4f4f4; }
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #710a0a;
+    color: white;
+    padding: 1rem 5%;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li a {
+    color: rgb(243, 240, 240);
+    text-decoration: none;
+    padding: 0 15px;
+}
+
+/* Hero Section */
+.hero {
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_IxtbyrWs5M9P6fky_F82atpNlIxovc3pKQ&s');
+    background-size:contain;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+/* Grid System */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 40px 5%;
+}
+
+.card {
+    background: rgb(227, 65, 65);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(123, 60, 60, 0.1);
+}
+
+/* --- MEDIA QUERIES --- */
+
+/* Tablets (Max 768px) */
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .hero h1 { font-size: 2rem; }
+}
+
+/* Mobile Phones (Max 480px) */
+@media (max-width: 480px) {
+    .navbar {
+        flex-direction: column;
+    }
+    .nav-links {
+        margin-top: 10px;
+    }
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
